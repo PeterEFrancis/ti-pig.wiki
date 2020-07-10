@@ -1,5 +1,3 @@
-# Tutorial
-
 The completed code is in the file `PIG`.
 
 *__Note:__ Indentation in the code snippets below is just for visibility. DO NOT INDENT.*
